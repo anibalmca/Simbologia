@@ -1,0 +1,6 @@
+{
+  "name": "Suite de Automatización y Simbología Eléctrica Industrial",
+  "description": "Plataforma profesional de ingeniería CAD para simbología eléctrica IEC/AutoCAD, galería de esquemas y simulación interactiva de tableros industriales, dirigida por Óscar Aníbal Mejía Castillo (MCOASAC Electric).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
